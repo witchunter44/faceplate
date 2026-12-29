@@ -3,6 +3,10 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/witchunter44/faceplate/releases/download/v1.0.0-preview/Faceplate-1.0.0-preview.apk"><img src="https://img.shields.io/badge/download-APK%20for%20Android-3ddc84?style=for-the-badge&logo=android&logoColor=white" alt="Download the APK for Android"></a>
+</p>
+
+<p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/licence-GPL--3.0--or--later-c9a94b?style=flat-square" alt="Licence: GPL 3.0 or later"></a>
   <img src="https://img.shields.io/badge/Android-8.0%2B-3ddc84?style=flat-square" alt="Android 8.0 or newer">
   <img src="https://img.shields.io/badge/ads-none-5b6b8c?style=flat-square" alt="No ads">
@@ -13,7 +17,17 @@ A music player for Android in the manner of the year 2000, whose face you can ta
 
 No ads, no accounts, no tracking. The app does not even ask for access to the internet.
 
-**[Draw a faceplate](docs/DRAWING.md)** · **[Templates](docs/templates)** · **[Build it](docs/BUILDING.md)** · **[Contribute](CONTRIBUTING.md)** · **[Privacy](docs/PRIVACY.md)**
+**[Download](#download)** · **[Draw a faceplate](docs/DRAWING.md)** · **[Templates](docs/templates)** · **[Build it](docs/BUILDING.md)** · **[Contribute](CONTRIBUTING.md)** · **[Privacy](docs/PRIVACY.md)**
+
+## Download
+
+**[Faceplate-1.0.0-preview.apk](https://github.com/witchunter44/faceplate/releases/download/v1.0.0-preview/Faceplate-1.0.0-preview.apk)** (8 MB) is the one for nearly every phone and tablet with Android 8.0 or newer.
+
+If Android says that it does not fit your device, take [the one for older 32-bit phones](https://github.com/witchunter44/faceplate/releases/download/v1.0.0-preview/Faceplate-1.0.0-preview-armv7.apk) or [the one for Intel Chromebooks and emulators](https://github.com/witchunter44/faceplate/releases/download/v1.0.0-preview/Faceplate-1.0.0-preview-x86_64.apk).
+
+Open the file on the phone and allow your browser to install apps when Android asks. This is a preview, signed with a test key. The final version will install next to it as a separate app.
+
+So far Faceplate has been tested on Android 8 and 16 emulators, and the USB driver against DACs simulated in software. If you try it with a real DAC, in a car, or on an unusual phone, [say how it went](https://github.com/witchunter44/faceplate/issues).
 
 ## Six faces to start with
 
@@ -50,7 +64,7 @@ You can also load your own TTF and OTF fonts, open classic `.wsz` skins, and sha
 
 ## What it plays
 
-| | |
+| Kind | Formats |
 |---|---|
 | **Lossless** | FLAC, ALAC, WAV, AIFF, APE, WavPack, TTA, TAK, Shorten, MLP, TrueHD |
 | **Lossy** | MP3, AAC, Ogg Vorbis, Opus, WMA, Musepack, AC-3, DTS, AMR, RealAudio |
@@ -71,15 +85,13 @@ Files with copy protection do not play.
 
 ![Minidisc on a tablet](store/screenshots/tablet-2-minidisc.png)
 
-## Getting it
+## Building it yourself
 
-There is no ready APK to download yet, so for now you [build it yourself](docs/BUILDING.md). Scripts fetch and build the native libraries first; after that it is one command:
+Scripts fetch and build the native libraries first; after that it is one command. All of it is in [Building Faceplate](docs/BUILDING.md).
 
 ```sh
 ./gradlew :app:assembleDebug
 ```
-
-So far Faceplate has been tested on Android 8 and 16 emulators, and the USB driver against DACs simulated in software. If you try it with a real DAC, in a car, or on an unusual phone, [say how it went](https://github.com/witchunter44/faceplate/issues).
 
 ## What is where
 
