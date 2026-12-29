@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">Faceplate</string>
+    <string name="reset_skin" translatable="false">Default faceplate</string>
+    <string name="reset_skin_long" translatable="false">Go back to the default faceplate</string>
+    <string name="widget_player" translatable="false">Faceplate: Player</string>
+    <string name="widget_player_about" translatable="false">The whole player with all its buttons</string>
+    <string name="widget_bar" translatable="false">Faceplate: Bar</string>
+    <string name="widget_bar_about" translatable="false">Title, time and the three most important buttons</string>
+    <string name="widget_cover" translatable="false">Faceplate: Cover</string>
+    <string name="widget_cover_about" translatable="false">The cover and three buttons</string>
+    <string name="widget_playlist" translatable="false">Faceplate: Playlist</string>
+    <string name="widget_playlist_about" translatable="false">What plays next. Tap a track to play it</string>
+    <string name="widget_equalizer" translatable="false">Faceplate: Equalizer</string>
+    <string name="widget_equalizer_about" translatable="false">Switch it on, try presets, move the bands</string>
+</resources>

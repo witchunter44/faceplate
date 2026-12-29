@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A picture in the middle, the pieces that change every second over it, and places to touch over them.
+     Unused pieces are invisible, not gone: FrameLayout only gives its size to its children when it has several.
+     The id and clipToOutline keep the launcher from rounding the corners of a faceplate that has its own. -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@android:id/background"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:clipToOutline="true"
+    android:layoutDirection="ltr">
+
+    <FrameLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center">
+
+        <ImageView android:id="@+id/picture" android:layout_width="wrap_content" android:layout_height="wrap_content" android:importantForAccessibility="no" android:scaleType="fitXY" />
+        <ImageView android:id="@+id/live0" android:layout_width="match_parent" android:layout_height="match_parent" android:importantForAccessibility="no" android:scaleType="fitXY" android:visibility="invisible" />
+        <ImageView android:id="@+id/live1" android:layout_width="match_parent" android:layout_height="match_parent" android:importantForAccessibility="no" android:scaleType="fitXY" android:visibility="invisible" />
+        <ImageView android:id="@+id/live2" android:layout_width="match_parent" android:layout_height="match_parent" android:importantForAccessibility="no" android:scaleType="fitXY" android:visibility="invisible" />
+        <FrameLayout android:id="@+id/zones" android:layout_width="match_parent" android:layout_height="match_parent" />
+    </FrameLayout>
+</FrameLayout>

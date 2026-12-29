@@ -1,0 +1,41 @@
+name: Something does not work
+description: A crash, a file that will not play, a button in the wrong place
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: And what did you expect? A screenshot often says it best.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can it be made to happen again?
+      placeholder: |
+        1. Open an album
+        2. Turn on crossfade
+        3. ...
+  - type: input
+    id: device
+    attributes:
+      label: Phone and Android version
+      placeholder: Pixel 8, Android 16
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version of Faceplate
+      description: Menu, About Faceplate
+  - type: input
+    id: file
+    attributes:
+      label: Format of the file, if it is about one
+      placeholder: FLAC, 24 bit, 96 kHz
+  - type: input
+    id: output
+    attributes:
+      label: Where the sound went
+      placeholder: Speaker, Bluetooth headphones, USB DAC (which one)

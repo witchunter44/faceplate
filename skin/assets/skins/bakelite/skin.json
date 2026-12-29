@@ -1,0 +1,149 @@
+{
+  "format": 1,
+  "name": "Bakelite",
+  "author": "Faceplate",
+  "license": "CC0-1.0",
+  "fonts": {
+    "display": {
+      "file": "ostry-waski-11-b.ttf",
+      "size": 11
+    },
+    "small": {
+      "file": "ostry-sans-10.ttf",
+      "size": 10
+    },
+    "list": {
+      "file": "ostry-gro-11.ttf",
+      "size": 11
+    },
+    "clock": {
+      "glyphs": "clock.png",
+      "chars": "0123456789-: ",
+      "widths": [
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        5,
+        14
+      ]
+    }
+  },
+  "spectrum": [
+    "#8A3A04",
+    "#9E4605",
+    "#B35306",
+    "#C86007",
+    "#DA6D09",
+    "#E57A0F",
+    "#EF8615",
+    "#F9931B",
+    "#FFA026",
+    "#FFAC38",
+    "#FFB84A",
+    "#FFC45B",
+    "#FFD073",
+    "#FFDA8C",
+    "#FFE5A6",
+    "#FFF0C0"
+  ],
+  "tile": true,
+  "layout": {
+    "elements": {
+      "seek": {
+        "x": 14,
+        "y": 82,
+        "w": 242,
+        "h": 24
+      },
+      "volume": {
+        "y": 111,
+        "w": 112,
+        "x": 10
+      },
+      "balance": {
+        "y": 111,
+        "x": 128,
+        "w": 62
+      },
+      "eqToggle": {
+        "y": 111
+      },
+      "listToggle": {
+        "y": 111
+      },
+      "previous": {
+        "x": 8,
+        "y": 130,
+        "w": 38,
+        "h": 37
+      },
+      "play": {
+        "x": 47,
+        "y": 130,
+        "w": 38,
+        "h": 37
+      },
+      "pause": {
+        "x": 86,
+        "y": 130,
+        "w": 38,
+        "h": 37
+      },
+      "stop": {
+        "x": 125,
+        "y": 130,
+        "w": 38,
+        "h": 37
+      },
+      "next": {
+        "x": 164,
+        "y": 130,
+        "w": 38,
+        "h": 37
+      },
+      "curve": {
+        "pad": 4
+      },
+      "total": {
+        "pad": 4
+      },
+      "shuffle": {
+        "y": 131
+      },
+      "repeat": {
+        "y": 149
+      },
+      "subtitle": {
+        "y": 66
+      }
+    },
+    "knobs": {
+      "seek": {
+        "x": 178,
+        "y": 4,
+        "w": 7,
+        "h": 24
+      },
+      "volume": {
+        "x": 208,
+        "y": 4,
+        "w": 16,
+        "h": 16
+      },
+      "eq": {
+        "x": 234,
+        "y": 5,
+        "w": 18,
+        "h": 12
+      }
+    }
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "format": 1,
+  "name": "Jelly",
+  "author": "Faceplate",
+  "license": "CC0-1.0",
+  "fonts": {
+    "display": {
+      "file": "ostry-sans-11.ttf",
+      "size": 11
+    },
+    "small": {
+      "file": "silkscreen.ttf",
+      "size": 8
+    },
+    "list": {
+      "file": "ostry-sans-11.ttf",
+      "size": 11
+    },
+    "clock": {
+      "glyphs": "clock.png",
+      "chars": "0123456789-: ",
+      "widths": [
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        5,
+        14
+      ]
+    }
+  },
+  "colors": {
+    "peak": "#1C2A1A"
+  },
+  "spectrum": [
+    "#1C2A1A",
+    "#1C2A1A"
+  ],
+  "shapes": true,
+  "layout": {
+    "player": {
+      "height": 178
+    },
+    "elements": {
+      "previous": {
+        "x": 6,
+        "y": 130,
+        "w": 40,
+        "h": 40
+      },
+      "play": {
+        "x": 47,
+        "y": 130,
+        "w": 40,
+        "h": 40
+      },
+      "pause": {
+        "x": 88,
+        "y": 130,
+        "w": 40,
+        "h": 40
+      },
+      "stop": {
+        "x": 129,
+        "y": 130,
+        "w": 40,
+        "h": 40
+      },
+      "next": {
+        "x": 170,
+        "y": 130,
+        "w": 40,
+        "h": 40
+      },
+      "curve": {
+        "pad": 4
+      },
+      "total": {
+        "x": 195,
+        "w": 58,
+        "pad": 4
+      },
+      "shuffle": {
+        "x": 213,
+        "y": 132,
+        "w": 50,
+        "h": 17
+      },
+      "repeat": {
+        "x": 213,
+        "y": 151,
+        "w": 50,
+        "h": 17
+      }
+    }
+  }
+}

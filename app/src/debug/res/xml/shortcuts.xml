@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The way back when a home-made skin has no buttons left. -->
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="reset_skin"
+        android:enabled="true"
+        android:icon="@drawable/ic_reset"
+        android:shortcutLongLabel="@string/reset_skin_long"
+        android:shortcutShortLabel="@string/reset_skin">
+        <intent
+            android:action="app.faceplate.player.RESET_SKIN"
+            android:targetClass="app.faceplate.player.MainActivity"
+            android:targetPackage="app.faceplate.player.debug" />
+    </shortcut>
+</shortcuts>

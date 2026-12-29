@@ -1,0 +1,13 @@
+.gradle/
+.kotlin/
+build/
+.cxx/
+.idea/
+*.iml
+local.properties
+# signing keys never belong in the repository
+*.jks
+*.keystore
+keystore.properties
+/dist/
+__pycache__/

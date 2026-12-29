@@ -1,0 +1,41 @@
+name: Share a faceplate
+description: You have drawn one and want others to have it
+title: "Faceplate: "
+labels: [faceplate]
+body:
+  - type: textarea
+    id: picture
+    attributes:
+      label: What does it look like?
+      description: Drop a screenshot here.
+    validations:
+      required: true
+  - type: textarea
+    id: file
+    attributes:
+      label: The file
+      description: Change the ending from .faceplate to .zip and drop it here. To use it, others change it back.
+    validations:
+      required: true
+  - type: dropdown
+    id: licence
+    attributes:
+      label: What may others do with it?
+      options:
+        - Anything (CC0)
+        - Use and change it, if they name me (CC BY 4.0)
+        - Something else, written below
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else?
+      description: How you made it, whose fonts are inside.
+  - type: checkboxes
+    id: own
+    attributes:
+      label: One more thing
+      options:
+        - label: I drew it myself, and it has no logos, characters or fonts that I may not share.
+          required: true

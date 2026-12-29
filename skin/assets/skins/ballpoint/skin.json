@@ -1,0 +1,53 @@
+{
+  "format": 1,
+  "name": "Ballpoint",
+  "author": "Faceplate",
+  "license": "CC0-1.0",
+  "fonts": {
+    "display": {
+      "file": "ballpoint.ttf",
+      "size": 13
+    },
+    "small": {
+      "file": "ballpoint.ttf",
+      "size": 10
+    },
+    "list": {
+      "file": "ballpoint.ttf",
+      "size": 12
+    },
+    "clock": {
+      "file": "ballpoint.ttf",
+      "size": 27
+    }
+  },
+  "spectrum": [
+    "#1B2FA8",
+    "#1B2FA8",
+    "#1B2FA8",
+    "#C4202C"
+  ],
+  "curve": [
+    "#C4202C"
+  ],
+  "tile": true,
+  "colors": {
+    "peak": "#C4202C"
+  },
+  "layout": {
+    "eq": {
+      "height": 128
+    },
+    "player": {
+      "height": 176
+    },
+    "elements": {
+      "curve": {
+        "pad": 2
+      },
+      "total": {
+        "pad": 2
+      }
+    }
+  }
+}

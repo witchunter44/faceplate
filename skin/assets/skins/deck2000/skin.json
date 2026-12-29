@@ -1,0 +1,57 @@
+{
+  "format": 1,
+  "name": "Deck 2000",
+  "author": "Faceplate",
+  "license": "CC0-1.0",
+  "fonts": {
+    "display": {
+      "file": "silkscreen.ttf",
+      "size": 8
+    },
+    "small": {
+      "file": "silkscreen.ttf",
+      "size": 8
+    },
+    "list": {
+      "file": "ostry-waski-11.ttf",
+      "size": 11
+    },
+    "clock": {
+      "glyphs": "clock.png",
+      "chars": "0123456789-: ",
+      "widths": [
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        5,
+        14
+      ]
+    }
+  },
+  "spectrum": [
+    "#188400",
+    "#1D9C05",
+    "#23B50A",
+    "#29CE10",
+    "#4BD215",
+    "#6DD71A",
+    "#8FDC20",
+    "#A6CF20",
+    "#BEC220",
+    "#D6B521",
+    "#D69A16",
+    "#D6800B",
+    "#D66600",
+    "#DE5405",
+    "#E6420A",
+    "#EF3110"
+  ]
+}

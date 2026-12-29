@@ -1,0 +1,171 @@
+{
+  "format": 1,
+  "name": "Minidisc",
+  "author": "Faceplate",
+  "license": "CC0-1.0",
+  "fonts": {
+    "display": {
+      "file": "ostry-sans-11.ttf",
+      "size": 11
+    },
+    "small": {
+      "file": "silkscreen.ttf",
+      "size": 8
+    },
+    "list": {
+      "file": "ostry-sans-10.ttf",
+      "size": 10
+    },
+    "clock": {
+      "glyphs": "clock.png",
+      "chars": "0123456789-: ",
+      "widths": [
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        5,
+        14
+      ]
+    }
+  },
+  "frames": {
+    "state": {
+      "file": "disc.png",
+      "count": 18
+    }
+  },
+  "spectrum": [
+    "#7CC8FF",
+    "#BCE4FF",
+    "#FFFFFF"
+  ],
+  "curve": [
+    "#FFFFFF"
+  ],
+  "layout": {
+    "player": {
+      "height": 188
+    },
+    "elements": {
+      "state": {
+        "x": 11,
+        "y": 28,
+        "w": 62,
+        "h": 62
+      },
+      "song": {
+        "x": 86,
+        "y": 25,
+        "w": 132
+      },
+      "subtitle": {
+        "x": 86,
+        "y": 38,
+        "w": 132,
+        "h": 12
+      },
+      "info": {
+        "x": 86,
+        "y": 52,
+        "w": 132
+      },
+      "info2": {
+        "x": 86,
+        "y": 61,
+        "w": 132
+      },
+      "cover": {
+        "x": 223,
+        "y": 25,
+        "w": 34,
+        "h": 34
+      },
+      "visual": {
+        "x": 86,
+        "y": 76,
+        "w": 98,
+        "h": 17
+      },
+      "clock": {
+        "x": 189,
+        "y": 70,
+        "w": 68,
+        "h": 23
+      },
+      "seek": {
+        "y": 101,
+        "h": 16
+      },
+      "volume": {
+        "y": 119,
+        "h": 16
+      },
+      "balance": {
+        "y": 119,
+        "h": 16
+      },
+      "eqToggle": {
+        "y": 119
+      },
+      "listToggle": {
+        "y": 119
+      },
+      "previous": {
+        "x": 8,
+        "y": 142,
+        "w": 38,
+        "h": 38
+      },
+      "play": {
+        "x": 49,
+        "y": 138,
+        "w": 46,
+        "h": 46
+      },
+      "pause": {
+        "x": 98,
+        "y": 142,
+        "w": 38,
+        "h": 38
+      },
+      "stop": {
+        "x": 138,
+        "y": 142,
+        "w": 38,
+        "h": 38
+      },
+      "next": {
+        "x": 178,
+        "y": 142,
+        "w": 38,
+        "h": 38
+      },
+      "shuffle": {
+        "x": 219,
+        "y": 143,
+        "w": 44,
+        "h": 17
+      },
+      "repeat": {
+        "x": 219,
+        "y": 162,
+        "w": 44,
+        "h": 17
+      },
+      "curve": {
+        "pad": 2
+      },
+      "total": {
+        "pad": 2
+      }
+    }
+  }
+}
