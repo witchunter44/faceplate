@@ -45,6 +45,8 @@ faceplate.native=/path/to/faceplate-native
 | `preview` | `app.faceplate.player.preview` | trying out: optimised like the release, signed with the debug key |
 | `release` | `app.faceplate.player` | publishing |
 
+The small APKs for downloading are the preview, built for one kind of processor at a time: `./gradlew :app:assemblePreview -Pabi=arm64-v8a`.
+
 ## 3. A signed release (Windows)
 
 ```powershell

@@ -60,6 +60,9 @@ android {
     sourceSets["main"].assets.directories.add(rootProject.file("skin/assets").path)
 }
 
+// The preview is downloaded as a plain APK, so its libraries are packed: a third of the size. The release leaves that to the store.
+androidComponents { onVariants(selector().withBuildType("preview")) { it.packaging.jniLibs.useLegacyPackaging.set(true) } }
+
 ksp { arg("room.schemaLocation", "$projectDir/schemas") }
 
 dependencies {

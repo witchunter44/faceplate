@@ -40,6 +40,9 @@ BUILD="$NATIVE_DIR/build/ffmpeg-$ABI"
 OUT="$NATIVE_DIR/out/$ABI"
 [ -f "$SRC/configure" ] || { echo "missing $SRC, run tools/fetch-sources.sh first" >&2; exit 1; }
 
+# FFmpeg writes the names of its source files into the library: only the part inside its own folder, not where it lies on this computer
+WHERE="$SRC"; if command -v cygpath >/dev/null; then WHERE="$(cygpath -m "$SRC")"; fi
+
 rm -rf "$BUILD"; mkdir -p "$BUILD/tmp" "$OUT"; cd "$BUILD"
 export TMPDIR="$BUILD/tmp"
 
@@ -47,7 +50,7 @@ export TMPDIR="$BUILD/tmp"
   --prefix="$OUT" --target-os=android --arch=$ARCH --cpu=$CPU --enable-cross-compile \
   --cc="$TC/clang$EXE --target=$TRIPLE" --cxx="$TC/clang++$EXE --target=$TRIPLE" --ld="$TC/clang$EXE --target=$TRIPLE" \
   --ar="$TC/llvm-ar$EXE" --ranlib="$TC/llvm-ranlib$EXE" --nm="$TC/llvm-nm$EXE" --strip="$TC/llvm-strip$EXE" --pkg-config=false \
-  --extra-cflags="-fPIC -O2 -ffunction-sections -fdata-sections" \
+  --extra-cflags="-fPIC -O2 -ffunction-sections -fdata-sections -ffile-prefix-map=$WHERE/=ffmpeg/" \
   --enable-static --disable-shared --enable-pic --disable-debug --disable-autodetect \
   --disable-programs --disable-doc --disable-network --disable-everything \
   --disable-avdevice --disable-avfilter --disable-swscale --enable-swresample \

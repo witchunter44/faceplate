@@ -7,7 +7,7 @@ AUDIO="$1"; HERE="$(cd "$(dirname "$0")/.." && pwd)"
 ABI="${2:-$(adb shell getprop ro.product.cpu.abi | tr -d '\r')}"
 path(){ if command -v cygpath >/dev/null; then cygpath -m "$1"; else echo "$1"; fi; }
 export MSYS_NO_PATHCONV=1
-B="$NATIVE_DIR/build/test-$ABI"; mkdir -p "$B"
+B="$NATIVE_DIR/build/test-$ABI"; mkdir -p "$B"; rm -f "$B/engine_test"  # never test an old one
 [ -f "$B/build.ninja" ] || "$CMAKE_DIR/cmake" -G Ninja -S "$(path "$HERE/engine/src/main/cpp")" -B "$(path "$B")" -DCMAKE_MAKE_PROGRAM="$(path "$CMAKE_DIR/ninja")" \
   -DCMAKE_TOOLCHAIN_FILE="$(path "$ANDROID_NDK")/build/cmake/android.toolchain.cmake" -DANDROID_ABI="$ABI" -DANDROID_PLATFORM=android-26 -DANDROID_STL=c++_static \
   -DCMAKE_BUILD_TYPE=Release -DFACEPLATE_TESTS=ON -DFACEPLATE_NATIVE="$(path "$NATIVE_DIR")" > "$B/configure.log" 2>&1 || { cat "$B/configure.log"; exit 1; }

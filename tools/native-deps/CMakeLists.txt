@@ -4,7 +4,8 @@ project(faceplate_native_deps C CXX)
 set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(CMAKE_POSITION_INDEPENDENT_CODE ON)
-add_compile_options(-ffunction-sections -fdata-sections)
+# the last one keeps the folders of this computer out of the libraries
+add_compile_options(-ffunction-sections -fdata-sections "-ffile-prefix-map=${SOURCES}/=")
 
 set(OPENMPT ${SOURCES}/libopenmpt)
 file(GLOB OPENMPT_FILES ${OPENMPT}/common/*.cpp ${OPENMPT}/sounddsp/*.cpp ${OPENMPT}/soundlib/*.cpp ${OPENMPT}/soundlib/plugins/*.cpp
